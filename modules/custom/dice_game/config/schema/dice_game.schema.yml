@@ -1,0 +1,26 @@
+dice_game.settings:
+  type: config_object
+  label: 'Dice Game settings'
+  mapping:
+    consigna_1:
+      type: text
+      label: 'Consigna 1'
+    consigna_2:
+      type: text
+      label: 'Consigna 2'
+    consigna_3:
+      type: text
+      label: 'Consigna 3'
+    consigna_4:
+      type: text
+      label: 'Consigna 4'
+    consigna_5:
+      type: text
+      label: 'Consigna 5'
+    consigna_6:
+      type: text
+      label: 'Consigna 6'
+    consigna_7:
+      type: text
+      label: 'Consigna 7'
+

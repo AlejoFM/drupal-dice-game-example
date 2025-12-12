@@ -1,0 +1,23 @@
+<?php
+
+/**
+ * @file
+ * Módulo Dice Game - Dado virtual con consignas configurables.
+ */
+
+use Drupal\Core\Routing\RouteMatchInterface;
+
+/**
+ * Implements hook_theme().
+ */
+function dice_game_theme($existing, $type, $theme, $path) {
+  return [
+    'dice_game_page' => [
+      'variables' => [
+        'consignas' => [],
+      ],
+      'template' => 'dice-game-page',
+    ],
+  ];
+}
+

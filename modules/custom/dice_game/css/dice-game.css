@@ -1,0 +1,44 @@
+.dice-game-wrapper {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.dice-display {
+  width: 120px;
+  height: 120px;
+  margin: 0 auto 1rem;
+  border-radius: 20px;
+  border: 3px solid #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 3rem;
+  font-weight: bold;
+  background: #fff;
+  transition: transform 0.2s ease;
+}
+
+.dice-display--rolling {
+  transform: rotate(20deg) scale(1.05);
+}
+
+.dice-roll-btn {
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 1rem;
+  background: #0074bd;
+  color: #fff;
+  cursor: pointer;
+}
+
+@media (max-width: 480px) {
+  .dice-display {
+    width: 96px;
+    height: 96px;
+    font-size: 2.5rem;
+  }
+}
+

@@ -1,0 +1,16 @@
+dice_game.page:
+  path: '/dado-virtual'
+  defaults:
+    _controller: '\Drupal\dice_game\Controller\DiceGameController::page'
+    _title: 'Dado virtual'
+  requirements:
+    _permission: 'access content'
+
+dice_game.settings:
+  path: '/admin/config/development/dice-game'
+  defaults:
+    _form: '\Drupal\dice_game\Form\DiceGameSettingsForm'
+    _title: 'Configuración dado virtual'
+  requirements:
+    _permission: 'administer site configuration'
+

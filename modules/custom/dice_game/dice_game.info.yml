@@ -1,0 +1,6 @@
+name: 'Dice Game'
+type: module
+description: 'Dado / ruleta del 1 al 6 con consignas configurables.'
+core_version_requirement: ^9 || ^10
+package: 'Custom'
+

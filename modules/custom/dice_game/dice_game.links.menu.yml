@@ -1,0 +1,12 @@
+dice_game.page:
+  title: 'Dado virtual'
+  route_name: dice_game.page
+  parent: system.main
+  weight: 0
+
+dice_game.settings:
+  title: 'Configuración dado virtual'
+  route_name: dice_game.settings
+  parent: system.admin_config_development
+  weight: 10
+

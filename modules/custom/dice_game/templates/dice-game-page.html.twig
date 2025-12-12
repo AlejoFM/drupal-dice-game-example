@@ -1,0 +1,37 @@
+<div class="dice-game-wrapper">
+  <div class="dice-game-dado-container">
+    <div id="dice-display" class="dice-display dice-display--initial">
+      1
+    </div>
+
+    <button id="dice-roll-btn" class="dice-roll-btn">
+      Tirar dado
+    </button>
+  </div>
+
+  <div class="dice-game-consignas">
+    <h2>Consignas especiales</h2>
+    {% set has_consignas = false %}
+    {% for consigna in consignas %}
+      {% if consigna and consigna|trim %}
+        {% set has_consignas = true %}
+      {% endif %}
+    {% endfor %}
+    
+    {% if has_consignas %}
+      <ol>
+        {% for consigna in consignas %}
+          {% if consigna and consigna|trim %}
+            <li>{{ consigna|nl2br }}</li>
+          {% endif %}
+        {% endfor %}
+      </ol>
+    {% else %}
+      <p class="dice-game-no-consignas">
+        No hay consignas configuradas. 
+        <a href="/admin/config/development/dice-game">Configurar consignas</a>
+      </p>
+    {% endif %}
+  </div>
+</div>
+

@@ -1,0 +1,7 @@
+dice_game:
+  js:
+    js/dice-game.js: {}
+  css:
+    theme:
+      css/dice-game.css: {}
+
